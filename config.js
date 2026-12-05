@@ -6,6 +6,6 @@ window.SITE = {
   site: 'https://sidekey-app.com',
   // 구글 플레이 앱 주소 (패키지 이름이 바뀌면 함께 바꾸세요)
   play: 'https://play.google.com/store/apps/details?id=com.ragar.sidekey',
-  email: 'support@example.com',
-  business: '상호: [상호] · 대표자: [대표자] · 사업자등록번호: [000-00-00000] · 통신판매업 신고번호: [제0000-지역-0000호]<br>주소: [주소] · 이메일: support@example.com<br>© SideKey. 결제는 Google Play를 통해 이루어집니다.',
+  email: 'ragaroffice@gmail.com',
+  business: '운영자: RagAr (대표 이인혜) · 이메일: ragaroffice@gmail.com<br>© SideKey. 폰 앱과 PC 프로그램은 무료로 제공되며, 앱에는 광고가 포함되어 있어요.',
 };
