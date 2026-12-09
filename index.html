@@ -58,9 +58,9 @@
 
   <section id="how">
     <div class="wrap">
-      <div class="sh"><small>사용 방법</small><h2>3분이면 시작해요</h2><p>PC 프로그램과 폰 앱을 설치하고, QR 코드로 한 번만 연결하면 끝이에요.</p></div>
+      <div class="sh"><small>사용 방법</small><h2>3분이면 시작해요</h2><p>PC 프로그램을 받고 폰 앱을 설치한 뒤, QR 코드로 한 번만 연결하면 끝이에요.</p></div>
       <div class="steps">
-        <div class="step"><h3>PC 프로그램 설치</h3><p>아래 버튼으로 받은 설치 파일을 실행하세요. 설치가 끝나면 작업 표시줄 오른쪽에 SideKey 아이콘이 생겨요.</p><a class="btn dark sm" data-link="download">Windows용 다운로드</a></div>
+        <div class="step"><h3>PC 프로그램 받기</h3><p>받은 압축 파일을 풀고, SideKey 폴더 안의 <b>SideKey.bat</b>를 실행하세요. 설치 없이 바로 켜지고, 작업 표시줄 오른쪽에 SideKey 아이콘이 생겨요.</p><a class="btn dark sm" data-link="download">Windows용 다운로드</a></div>
         <div class="step"><h3>폰에 SideKey 앱 설치</h3><p>Google Play에서 SideKey를 무료로 설치하세요.</p><a class="btn light sm" data-link="play">Google Play 열기</a></div>
         <div class="step"><h3>QR 코드로 연결</h3><p>PC의 SideKey 설정 화면에 보이는 QR 코드를 앱의 <b>QR 코드 스캔하기</b>로 찍으면 연결돼요.</p></div>
       </div>
@@ -117,6 +117,7 @@
         <details><summary>광고를 완전히 없앨 수 있나요?</summary><p>앱 설정(톱니바퀴)의 '광고 제거'에서 8,000원을 한 번 결제하면 모든 광고가 사라져요. 정기 결제가 아니라 추가 요금이 없고, 폰을 바꿔도 같은 Google 계정이면 '구매 복원'으로 다시 적용돼요.</p></details>
         <details><summary>결제 없이 광고를 잠깐 없앨 수 있나요?</summary><p>앱 설정(톱니바퀴) → 광고 제거의 '광고 1편 보고 24시간 광고 없이'를 누르고 짧은 광고를 끝까지 보면 24시간 동안 광고 없이 쓸 수 있어요.</p></details>
         <details><summary>폰과 PC가 연결되지 않아요.</summary><p>① PC 프로그램이 켜져 있는지(작업 표시줄 오른쪽 SideKey 아이콘) ② PC와 폰이 같은 Wi‑Fi에 있는지 ③ Windows 방화벽에서 SideKey가 허용됐는지 확인해 주세요. 회사·학교 네트워크에서는 기기끼리 통신이 막혀 있을 수 있어요.</p></details>
+        <details><summary>PC 프로그램을 실행하면 'Windows의 PC 보호' 창이 떠요.</summary><p>새로 나온 프로그램이라 Windows가 한 번 확인하는 창이에요. <b>추가 정보 → 실행</b>을 누르면 켜져요. 압축을 푼 SideKey 폴더는 문서 폴더처럼 원하는 곳에 두고 쓰면 되고, Windows 시작 시 자동 실행은 작업 표시줄의 SideKey 아이콘 메뉴에서 켤 수 있어요.</p></details>
         <details><summary>Mac이나 아이폰에서도 쓸 수 있나요?</summary><p>지금은 Windows PC와 안드로이드 폰을 지원해요.</p></details>
         <details><summary>다른 사이트에서 받은 SideKey를 써도 되나요?</summary><p>안 돼요. PC 프로그램은 sidekey-app.com에서, 폰 앱은 Google Play에서만 배포해요. 다른 곳에서 받은 파일은 악성코드가 들어 있거나 변조됐을 수 있고, 이로 인해 생긴 문제는 저희가 책임질 수 없어요. 자세한 내용은 <a href="terms.html">이용약관</a> 제14조를 확인해 주세요.</p></details>
         <details><summary>어떤 프로그램에서 쓸 수 있나요?</summary><p>키보드 단축키를 쓰는 프로그램이라면 대부분 쓸 수 있어요. 포토샵, 일러스트레이터, 클립스튜디오, 프리미어, 애프터이펙트, OBS, VS Code 등을 위한 기본 프리셋이 들어 있어요.</p></details>
@@ -142,7 +143,7 @@
   </div>
 </footer>
 
-<script src="config.js"></script>
+<script src="config.js?v=1209"></script>
 <script>
   // 링크 채우기 (주소는 config.js 한 곳에서 관리)
   document.querySelectorAll('[data-link]').forEach((a) => {
